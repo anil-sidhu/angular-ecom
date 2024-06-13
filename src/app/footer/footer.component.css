@@ -1,22 +1,39 @@
-ul{
-    margin: 0;
-    padding: 0;
+ 
+.footer ul {
+  list-style: none;
+  padding: 0;
 }
+
+
+.footer a {
+  text-decoration: none;
+  color: #333;
+}
+.footer a:hover {
+  color: #7c7878; 
+}
+
 .footer {
-    padding: 10px;
-    text-align: center;
-    position: fixed;
-    bottom: 0;
-    right: 0;
-    left: 0;
-    background-color: #fff;
+  background-color: #f4f4f4; 
+  padding: 20px;
+  text-align: center;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  color: #333;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  
 }
-.footer ul{
-    list-style-type: none;
-    display: flex;
-    justify-content: space-between;
+
+.footer li {
+  display: inline-block;
+  margin: 0 10px; 
 }
-.footer ul li a{
-    color: blueviolet;
-    text-decoration: none;
-}
+
+.footer p {
+  margin-top: 10px; 
+  font-size: 14px; 
+  color: #0c0a0a;
+} 
